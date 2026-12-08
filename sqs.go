@@ -1,4 +1,4 @@
-// Generated from service/sqs/v1.53.1
+// Generated from service/sqs/v1.53.3
 
 package sqsextendedclient
 
